@@ -1,0 +1,23 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "WMUXN7DK2R.com.thrivefitness.flexfit.stg"
+        ],
+        "components": [
+          {
+            "/": "/*",
+            "comment": "Staging link host - every path opens in the [STG] FLEX app."
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "WMUXN7DK2R.com.thrivefitness.flexfit.stg"
+    ]
+  }
+}
